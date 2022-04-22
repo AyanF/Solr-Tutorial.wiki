@@ -10,14 +10,13 @@ Declares type of field and other parameters determining if a field has to be ind
 
 3.Field Attributes
 
-Indexed - indexed=true enable us to perform search, sort and faceting operations.
+  Indexed - indexed=true enable us to perform search, sort and faceting operations.
 
-Stored - stored = true means you can retrieve the field when you search. 
+  Stored - stored = true means you can retrieve the field when you search. 
 
-docValues - Build a forward index in a column stride fashion.
+  docValues - Build a forward index in a column stride fashion.
 
-row-oriented (stored fields)
-
+ row-oriented (stored fields)
 {
 'doc1': {'A':1, 'B':2, 'C':3},
 'doc2': {'A':2, 'B':3, 'C':4},
@@ -32,7 +31,7 @@ column-oriented (docValues)
 'C': {'doc1':3, 'doc2':4, 'doc3':2}
 }
 
-multiValued - Store comma separated multiple values.
+  multiValued - Store comma separated multiple values.
 
   
 
