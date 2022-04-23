@@ -8,30 +8,29 @@ A Solr Core is a running instance of a Lucene index that contains all the Solr c
 2. Schema.xml
 Declares type of field and other parameters determining if a field has to be indexed, stored etc.
 
-3. Field Attributes
+3. Field Attributes:
 
-  Indexed - indexed=true enable us to perform search, sort and faceting operations.
+    Indexed - indexed=true enable us to perform search, sort and faceting operations.
 
-  Stored - stored = true means you can retrieve the field when you search. 
+    Stored - stored = true means you can retrieve the field when you search. 
 
-  docValues - Build a forward index in a column stride fashion.
+    docValues - Build a forward index in a column stride fashion.
 
- row-oriented (stored fields)
-{
-'doc1': {'A':1, 'B':2, 'C':3},
-'doc2': {'A':2, 'B':3, 'C':4},
-'doc3': {'A':4, 'B':3, 'C':2}
-}
+    row-oriented (stored fields)
+     {
+       'doc1': {'A':1, 'B':2, 'C':3},
+       'doc2': {'A':2, 'B':3, 'C':4},
+       'doc3': {'A':4, 'B':3, 'C':2}
+     }
 
-column-oriented (docValues)
+    column-oriented (docValues)
+    {
+      'A': {'doc1':1, 'doc2':2, 'doc3':4},
+      'B': {'doc1':2, 'doc2':3, 'doc3':3},
+      'C': {'doc1':3, 'doc2':4, 'doc3':2}
+    }
 
-{
-'A': {'doc1':1, 'doc2':2, 'doc3':4},
-'B': {'doc1':2, 'doc2':3, 'doc3':3},
-'C': {'doc1':3, 'doc2':4, 'doc3':2}
-}
-
-  multiValued - Store comma separated multiple values.
+   multiValued - Store comma separated multiple values.
 
 4. Fields in custom JSON data  
     i) author - Used for searching using author name, grouping and faceting. 
