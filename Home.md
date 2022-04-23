@@ -43,6 +43,16 @@ Declares type of field and other parameters determining if a field has to be ind
  viii) quantity - Not indexed or stored, this data is not present in Solr, only in JSON  docs for purpose of record.
    ix) type - Indexed and stored for filtering out books based on type (paperback/hardcover etc). 
 
+Faceting - 
+
+Faceting is the arrangement of search results into categories based on indexed terms.
+Searchers are presented with the indexed terms, along with numerical counts of how many matching documents were found were each term. Faceting makes it easy for users to explore search results, narrowing in on exactly the results they are looking for.
+
+
+Grouping - 
+
+
+
  
   
 
