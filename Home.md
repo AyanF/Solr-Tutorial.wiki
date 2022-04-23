@@ -47,9 +47,14 @@ Faceting -
 
 Faceting is the arrangement of search results into categories based on indexed terms.
 Searchers are presented with the indexed terms, along with numerical counts of how many matching documents were found were each term. Faceting makes it easy for users to explore search results, narrowing in on exactly the results they are looking for.
+The faceted search is in fact based on browsing documents applying multiple filters to progressively reach the documents you're really interested in.
 
 
-Grouping - 
+Grouping -
+it allows to group search results by specified field. For example, if you group by the author field, then all documents with the same value in the author field fall into a single group. You will have a kind of tree as output.
+
+Sorting - 
+The sort parameter arranges search results in either ascending (asc) or descending (desc) order. The parameter can be used with either numerical or alphabetical content. The directions can be entered in either all lowercase or all uppercase letters (i.e., both asc and ASC are accepted). 
 
 
 
