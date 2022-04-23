@@ -71,6 +71,12 @@ Faceting is the arrangement of search results into categories based on indexed t
 Searchers are presented with the indexed terms, along with numerical counts of how many matching documents were found were each term. Faceting makes it easy for users to explore search results, narrowing in on exactly the results they are looking for.
 The faceted search is in fact based on browsing documents applying multiple filters to progressively reach the documents you're really interested in.
 
+Query Facet
+The query facet produces a single bucket of documents that match the domain as well as the specified query.
+
+Terms/Range facets 
+produces multiple buckets and assign each document in the domain into one (or more) of these buckets.
+
 
 Grouping -
 it allows to group search results by specified field. For example, if you group by the author field, then all documents with the same value in the author field fall into a single group. You will have a kind of tree as output.
