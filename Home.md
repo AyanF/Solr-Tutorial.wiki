@@ -17,39 +17,52 @@ Declares type of field and other parameters determining if a field has to be ind
     docValues - Build a forward index in a column stride fashion.
 
     row-oriented (stored fields)
+
      {
+
        'doc1': {'A':1, 'B':2, 'C':3},
+
        'doc2': {'A':2, 'B':3, 'C':4},
+
        'doc3': {'A':4, 'B':3, 'C':2}
+
      }
 
+
     column-oriented (docValues)
+
     {
+
       'A': {'doc1':1, 'doc2':2, 'doc3':4},
+
       'B': {'doc1':2, 'doc2':3, 'doc3':3},
+
       'C': {'doc1':3, 'doc2':4, 'doc3':2}
+
     }
+
 
    multiValued - Store comma separated multiple values.
 
-4. Fields in custom JSON data  
-    i) author - Used for searching using author name, grouping and faceting.
+4. Fields in custom JSON data   -
 
-   ii) date  - Search based on date and apply filters. 
+  i) author - Used for searching using author name, grouping and faceting.
+
+  ii) date  - Search based on date and apply filters.
 
   iii) genre - Search, group, facet and filter using genres.
  
-   iv) inStock - Filter out of stock books. 
+  iv) inStock - Filter out of stock books. 
 
-    v) currency - Filter for maximum budget and price range. 
+  v) currency - Filter for maximum budget and price range. 
 
-   vi) summary - Not indexed for searching, can be displayed using fields when searching using another parameter such as title. 
+  vi) summary - Not indexed for searching, can be displayed using fields when searching using another parameter such as title. 
 
   vii) title -  Indexed for searching.
 
- viii) quantity - Not indexed or stored, this data is not present in Solr, only in JSON  docs for purpose of record.
+  viii) quantity - Not indexed or stored, this data is not present in Solr, only in JSON  docs for purpose of record.
 
-   ix) type - Indexed and stored for filtering out books based on type (paperback/hardcover etc). 
+  ix) type - Indexed and stored for filtering out books based on type (paperback/hardcover etc). 
 
 
 Faceting - 
