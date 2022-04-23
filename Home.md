@@ -33,9 +33,9 @@ Declares type of field and other parameters determining if a field has to be ind
    multiValued - Store comma separated multiple values.
 
 4. Fields in custom JSON data  
-    i) author - Used for searching using author name, grouping and faceting. 
-   ii) date  - Search based on date and apply filters.
-  iii) genre - Search, group, facet and filter using genres. 
+    i) author - Used for searching using author name, grouping and faceting. </br>
+   ii) date  - Search based on date and apply filters. </br>
+  iii) genre - Search, group, facet and filter using genres. </br> 
    iv) inStock - Filter out of stock books. 
     v) currency - Filter for maximum budget and price range. 
    vi) summary - Not indexed for searching, can be displayed using fields when searching using another parameter such as title. 
