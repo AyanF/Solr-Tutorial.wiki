@@ -71,11 +71,20 @@ Faceting is the arrangement of search results into categories based on indexed t
 Searchers are presented with the indexed terms, along with numerical counts of how many matching documents were found were each term. Faceting makes it easy for users to explore search results, narrowing in on exactly the results they are looking for.
 The faceted search is in fact based on browsing documents applying multiple filters to progressively reach the documents you're really interested in.
 
-Query Facet
+  Types of Facets
+   There are 4 different types of bucketing facets, which behave in two different ways:
+
+   "terms" and "range" facets produce multiple buckets and assign each document in the domain into one (or more) of these buckets
+   "query" and "heatmap" facets always produce a single bucket which all documents in the domain belong to
+
+Query Facet:
 The query facet produces a single bucket of documents that match the domain as well as the specified query.
 
-Terms/Range facets 
-produces multiple buckets and assign each document in the domain into one (or more) of these buckets.
+Term Facet :
+A terms facet buckets the domain based on the unique values in a field.
+
+Range Facet :
+The range facet produces multiple buckets over a date or numeric field.
 
 
 Grouping -
@@ -85,8 +94,11 @@ Sorting -
 The sort parameter arranges search results in either ascending (asc) or descending (desc) order. The parameter can be used with either numerical or alphabetical content. The directions can be entered in either all lowercase or all uppercase letters (i.e., both asc and ASC are accepted). 
 
 
+Note - 
 
- 
+use [ ] for inclusive ranges
+use { } for exclusive ranges
+you can mix them like [ } for inclusive - exclusive and vice versa { ]
   
 
 
