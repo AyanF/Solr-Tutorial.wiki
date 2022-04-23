@@ -8,7 +8,7 @@ A Solr Core is a running instance of a Lucene index that contains all the Solr c
 2. Schema.xml
 Declares type of field and other parameters determining if a field has to be indexed, stored etc.
 
-3.Field Attributes
+3. Field Attributes
 
   Indexed - indexed=true enable us to perform search, sort and faceting operations.
 
@@ -33,6 +33,18 @@ column-oriented (docValues)
 
   multiValued - Store comma separated multiple values.
 
+4. Fields in custom JSON data  
+    i) author - Used for searching using author name, grouping and faceting. 
+   ii) date  - Search based on date and apply filters.
+  iii) genre - Search, group, facet and filter using genres. 
+   iv) inStock - Filter out of stock books. 
+    v) currency - Filter for maximum budget and price range. 
+   vi) summary - Not indexed for searching, can be displayed using fields when searching using another parameter such as title. 
+  vii) title -  Indexed for searching.
+ viii) quantity - Not indexed or stored, this data is not present in Solr, only in JSON  docs for purpose of record.
+   ix) type - Indexed and stored for filtering out books based on type (paperback/hardcover etc). 
+
+ 
   
 
 
